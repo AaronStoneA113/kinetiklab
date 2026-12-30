@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+:root {
+  --shell-bg: #fff9f2;
+  --shell-surface: #ffffff;
+  --shell-border: #f0dfd0;
+  --shell-text: #1f1726;
+  --shell-muted: #6e5f7a;
+  --shell-accent: #ff5a5f;
+  --shell-accent-fg: #ffffff;
+}
+
+[data-theme="dark"] {
+  --shell-bg: #140f1d;
+  --shell-surface: #1e172b;
+  --shell-border: #34294a;
+  --shell-text: #fbf8ff;
+  --shell-muted: #a699bd;
+  --shell-accent: #ff6b6b;
+  --shell-accent-fg: #140f1d;
+}
+
+body {
+  margin: 0;
+  background: var(--shell-bg);
+  color: var(--shell-text);
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  user-select: none;
+}
+
+input,
+textarea,
+pre,
+code {
+  user-select: text;
+}
+
+.card {
+  background: var(--shell-surface);
+  border: 1px solid var(--shell-border);
+  border-radius: 12px;
+}
